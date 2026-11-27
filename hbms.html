@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospital Booking Management System | Nelson K</title>
+<link rel="icon" href="img/ceo.jpg">
+<style>
+:root{--first:hsl(150,55%,45%);--bg:hsl(150,12%,4%);--card:hsl(150,8%,10%);--line:hsl(150,8%,20%);--white:hsl(150,24%,98%);--text:hsl(150,4%,70%);
+--grad:linear-gradient(90deg,hsl(150,75%,60%),hsl(150,100%,85%) 40%,hsl(150,100%,85%) 60%,hsl(150,75%,60%))}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Poppins,"Segoe UI",system-ui,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto;padding:1.2rem 1rem}
+.top .logo{color:var(--white);font-weight:600}
+.top .back{color:var(--white);font-weight:600}
+.top .back:hover{color:var(--first)}
+main{max-width:1000px;margin:0 auto;padding:1rem 1rem 3rem}
+.num{color:var(--first);font-size:2rem;font-weight:600}
+h1{color:var(--white);font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:.3rem 0 1rem}
+.lead{font-size:1.1rem;max-width:60ch}
+.pic{display:block;position:relative;margin:2rem 0;padding:1rem;background:var(--card);border-radius:1.5rem}
+.pic img{display:block;width:100%;max-height:70vh;object-fit:cover;border-radius:1rem}
+.pic span{position:absolute;right:1.6rem;bottom:1.6rem;background:rgba(0,0,0,.75);color:var(--white);padding:.35rem .9rem;border-radius:2rem;font-size:.85rem}
+h2{color:var(--white);font-size:1.5rem;margin:2.5rem 0 .8rem}
+p{max-width:68ch;margin-bottom:1rem}
+ul.list{list-style:none;display:grid;gap:.7rem;max-width:68ch}
+ul.list li{padding-left:1.5rem;position:relative}
+ul.list li::before{content:"";position:absolute;left:0;top:.7em;width:.55rem;height:.55rem;border-radius:50%;background:var(--first)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);color:var(--white);border-radius:.75rem;padding:.35rem .9rem;font-size:.85rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.nav a{color:var(--white);font-weight:600}
+.nav a:hover{color:var(--first)}
+.btn{display:inline-block;background:var(--grad);color:#111;font-weight:600;padding:.9rem 2rem;border-radius:4rem;margin-top:1rem}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;margin-top:1rem}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.plan.pop{border-color:var(--first)}
+.plan .badge{position:absolute;top:-.7rem;right:1rem;background:var(--grad);color:#111;font-size:.72rem;font-weight:600;padding:.15rem .7rem;border-radius:2rem}
+.plan h3{color:var(--white);font-size:1.1rem}
+.plan .who{font-size:.82rem;line-height:1.4}
+.plan .price{color:var(--white);font-size:1.55rem;font-weight:600;line-height:1.2;margin:.3rem 0}
+.plan .price small{font-size:.8rem;color:var(--text);font-weight:400}
+.plan ul{list-style:none;display:grid;gap:.35rem;font-size:.85rem;flex:1}
+.plan ul li{padding-left:1.2rem;position:relative;line-height:1.45}
+.plan ul li::before{content:"";position:absolute;left:0;top:.55em;width:.45rem;height:.45rem;border-radius:50%;background:var(--first)}
+.plan .foot{border-top:1px solid var(--line);padding-top:.7rem;margin-top:.4rem;font-size:.78rem;line-height:1.5}
+.plan .foot b{color:var(--white);font-weight:600}
+.tbl{overflow-x:auto;margin-top:1rem;border:1px solid var(--line);border-radius:1rem;background:var(--card)}
+.tbl table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:520px}
+.tbl th,.tbl td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{color:var(--white);font-weight:600;font-size:.8rem}
+.tbl td:first-child{color:var(--white);font-weight:600}
+.pnote{font-size:.82rem;max-width:68ch;margin-top:1rem;margin-bottom:0}
+h3.sub{color:var(--white);font-size:1.05rem;margin:2rem 0 0}
+</style>
+</head>
+<body>
+<div class="top"><a class="logo" href="index.html">Nelson K</a><a class="back" href="index.html#work">&larr; All works</a></div>
+<main>
+<span class="num">03</span>
+<h1>Hospital Booking Management System</h1>
+<p class="lead">Patients book hospital appointments securely and fast, and approved doctors and administrators handle bookings, reports, messages and services.</p>
+<a class="pic" href="img/hbms.webp" target="_blank" title="Open full size"><img src="img/hbms.webp" alt="Hospital Booking Management System preview"><span>Click to view full size</span></a>
+<h2>About this project</h2>
+<p>HBMS replaces the queue and the paper register with a booking record. Patients register, log in and book an appointment, then see every booking in one list where they can view, cancel or delete it.</p>
+<p>Doctors register as Pending Approval so the hospital decides who is active. Patients can send a medical report to a doctor and read the reply, message the hospital administrators, and open prescription details to download or print.</p>
+<h2>What it does</h2>
+<ul class="list">
+<li>Separate registration and login for patients, doctors and administrators</li>
+<li>Doctor Pending Approval status</li>
+<li>Appointment booking with a Booked Appointments list</li>
+<li>Patient reports with doctor replies</li>
+<li>Services catalogue with prices and Active or Not Active status</li>
+<li>Prescription view with download and print</li>
+</ul>
+<h2>Built with</h2>
+<ul class="chips">
+<li>PHP</li>
+<li>PDO</li>
+<li>PostgreSQL</li>
+<li>HTML5 and CSS3</li>
+<li>JavaScript</li>
+</ul>
+<h2>Pricing</h2>
+<p>Hospitals pay a monthly subscription by size. Counties and national bodies buy a licence with yearly support. Patients always use it free.</p>
+<div class="plans"><div class="plan"><h3>Starter</h3><p class="who" style="margin:0">Clinic or dispensary</p><div class="price">KES 6,500 <small>/ month</small></div><ul><li>Up to 5 doctors</li><li>Up to 300 bookings a month</li><li>2 administrator accounts</li><li>Email support, business hours</li></ul><div class="foot"><b>Setup</b> KES 30,000<br><b>Annual prepay</b> KES 65,000 (2 months free)<br><b>First year</b> KES 95,000</div></div><div class="plan pop"><span class="badge">Most popular</span><h3>Standard</h3><p class="who" style="margin:0">Health centre or mid-size hospital</p><div class="price">KES 15,000 <small>/ month</small></div><ul><li>Up to 20 doctors</li><li>Up to 1,500 bookings a month</li><li>5 administrator accounts</li><li>Email and phone support</li></ul><div class="foot"><b>Setup</b> KES 60,000<br><b>Annual prepay</b> KES 150,000 (2 months free)<br><b>First year</b> KES 210,000</div></div><div class="plan"><h3>Professional</h3><p class="who" style="margin:0">Large hospital</p><div class="price">KES 35,000 <small>/ month</small></div><ul><li>Up to 60 doctors</li><li>Up to 6,000 bookings a month</li><li>15 admins, up to 3 branches</li><li>Priority support, 4-hour response</li></ul><div class="foot"><b>Setup</b> KES 120,000<br><b>Annual prepay</b> KES 350,000 (2 months free)<br><b>First year</b> KES 470,000</div></div><div class="plan"><h3>Enterprise</h3><p class="who" style="margin:0">Hospital group with several branches</p><div class="price">From KES 75,000 <small>/ month</small></div><ul><li>Unlimited doctors and branches</li><li>Custom booking volumes</li><li>Unlimited administrators</li><li>Dedicated support and SLA</li></ul><div class="foot"><b>Setup</b> KES 250,000<br><b>Annual prepay</b> from KES 750,000<br><b>First year</b> from KES 1,000,000</div></div></div>
+<h3 class="sub">Other ways to buy</h3>
+<div class="tbl"><table><thead><tr><th>Option</th><th>Price (KES)</th><th>What you get</th></tr></thead><tbody><tr><td>Pay per booking</td><td>25 per confirmed booking, minimum 3,000 a month. No setup fee</td><td>Core booking, reports and replies for very small clinics. Upgrade to a tier any time</td></tr><tr><td>County government</td><td>4,200,000 one-time (range 3,000,000 to 5,500,000) + 840,000 a year</td><td>County-branded portal for all county facilities, staff training</td></tr><tr><td>National government</td><td>7,500,000 one-time (range 6,000,000 to 10,000,000) + 1,500,000 a year</td><td>National deployment, integration with official data standards, training of trainers, SLA</td></tr></tbody></table></div>
+<p class="pnote">Patients and families pay nothing. Faith-based and NGO facilities get 20% off the Standard and Professional tiers. Add-ons such as M-Pesa payments, a time-slot scheduler, SMS reminders and telemedicine are priced separately. All prices are in Kenya Shillings and exclude 16% VAT.</p>
+<div class="nav"><a href="tms.html">&larr; Previous project</a><a href="errand.html">Next project &rarr;</a></div>
+<a class="btn" href="index.html#contact">Work with me</a>
+</main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Writing | Nelson K</title>
+<link rel="icon" href="img/ceo.jpg">
+<style>
+:root{--first:hsl(150,55%,45%);--bg:hsl(150,12%,4%);--card:hsl(150,8%,10%);--line:hsl(150,8%,20%);--white:hsl(150,24%,98%);--text:hsl(150,4%,70%);
+--grad:linear-gradient(90deg,hsl(150,75%,60%),hsl(150,100%,85%) 40%,hsl(150,100%,85%) 60%,hsl(150,75%,60%))}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Poppins,"Segoe UI",system-ui,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto;padding:1.2rem 1rem}
+.top .logo{color:var(--white);font-weight:600}
+.top .back{color:var(--white);font-weight:600}
+.top .back:hover{color:var(--first)}
+main{max-width:1000px;margin:0 auto;padding:1rem 1rem 3rem}
+.num{color:var(--first);font-size:2rem;font-weight:600}
+h1{color:var(--white);font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:.3rem 0 1rem}
+.lead{font-size:1.1rem;max-width:60ch}
+.pic{display:block;position:relative;margin:2rem 0;padding:1rem;background:var(--card);border-radius:1.5rem}
+.pic img{display:block;width:100%;max-height:70vh;object-fit:cover;border-radius:1rem}
+.pic span{position:absolute;right:1.6rem;bottom:1.6rem;background:rgba(0,0,0,.75);color:var(--white);padding:.35rem .9rem;border-radius:2rem;font-size:.85rem}
+h2{color:var(--white);font-size:1.5rem;margin:2.5rem 0 .8rem}
+p{max-width:68ch;margin-bottom:1rem}
+ul.list{list-style:none;display:grid;gap:.7rem;max-width:68ch}
+ul.list li{padding-left:1.5rem;position:relative}
+ul.list li::before{content:"";position:absolute;left:0;top:.7em;width:.55rem;height:.55rem;border-radius:50%;background:var(--first)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);color:var(--white);border-radius:.75rem;padding:.35rem .9rem;font-size:.85rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.nav a{color:var(--white);font-weight:600}
+.nav a:hover{color:var(--first)}
+.btn{display:inline-block;background:var(--grad);color:#111;font-weight:600;padding:.9rem 2rem;border-radius:4rem;margin-top:1rem}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;margin-top:1rem}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.plan.pop{border-color:var(--first)}
+.plan .badge{position:absolute;top:-.7rem;right:1rem;background:var(--grad);color:#111;font-size:.72rem;font-weight:600;padding:.15rem .7rem;border-radius:2rem}
+.plan h3{color:var(--white);font-size:1.1rem}
+.plan .who{font-size:.82rem;line-height:1.4}
+.plan .price{color:var(--white);font-size:1.55rem;font-weight:600;line-height:1.2;margin:.3rem 0}
+.plan .price small{font-size:.8rem;color:var(--text);font-weight:400}
+.plan ul{list-style:none;display:grid;gap:.35rem;font-size:.85rem;flex:1}
+.plan ul li{padding-left:1.2rem;position:relative;line-height:1.45}
+.plan ul li::before{content:"";position:absolute;left:0;top:.55em;width:.45rem;height:.45rem;border-radius:50%;background:var(--first)}
+.plan .foot{border-top:1px solid var(--line);padding-top:.7rem;margin-top:.4rem;font-size:.78rem;line-height:1.5}
+.plan .foot b{color:var(--white);font-weight:600}
+.tbl{overflow-x:auto;margin-top:1rem;border:1px solid var(--line);border-radius:1rem;background:var(--card)}
+.tbl table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:520px}
+.tbl th,.tbl td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{color:var(--white);font-weight:600;font-size:.8rem}
+.tbl td:first-child{color:var(--white);font-weight:600}
+.pnote{font-size:.82rem;max-width:68ch;margin-top:1rem;margin-bottom:0}
+h3.sub{color:var(--white);font-size:1.05rem;margin:2rem 0 0}
+</style>
+</head>
+<body>
+<div class="top"><a class="logo" href="index.html">Nelson K</a><a class="back" href="index.html#work">&larr; All works</a></div>
+<main>
+<span class="num">05</span>
+<h1>Resume Writing</h1>
+<p class="lead">Professional CVs written in the modern format for job applications.</p>
+<a class="pic" href="img/cv.png" target="_blank" title="Open full size"><img src="img/cv.png" alt="Resume Writing preview"><span>Click to view full size</span></a>
+<h2>About this project</h2>
+<p>Each CV is written to put the strongest points first: clear sections, honest achievements and a layout that works for both people and applicant tracking software. It is tailored to the job the applicant wants.</p>
+<h2>What it does</h2>
+<ul class="list">
+<li>Modern, readable layout</li>
+<li>Achievement-focused wording</li>
+<li>Tailored to the job you are applying for</li>
+<li>Delivered ready to send</li>
+</ul>
+<h2>Built with</h2>
+<ul class="chips">
+<li>Modern CV format</li>
+<li>Word and PDF</li>
+</ul>
+<h2>Pricing</h2>
+<p>Simple prices, no surprises. Every CV is written for you, tailored to the job you want, and delivered ready to send.</p>
+<div class="plans"><div class="plan"><h3>Starter CV</h3><p class="who" style="margin:0">Students and first-time job seekers</p><div class="price">KES 800 <small>one-time</small></div><ul><li>Modern one-page CV</li><li>Layout that works with applicant tracking software</li><li>Word and PDF files</li><li>1 free revision</li></ul></div><div class="plan pop"><span class="badge">Most popular</span><h3>Professional CV</h3><p class="who" style="margin:0">Job seekers with work experience</p><div class="price">KES 1,500 <small>one-time</small></div><ul><li>Tailored CV, up to 2 pages</li><li>Achievement-focused wording</li><li>Matching cover letter included</li><li>Word and PDF files</li><li>2 free revisions</li></ul></div><div class="plan"><h3>Career Pack</h3><p class="who" style="margin:0">Serious job hunters and career changers</p><div class="price">KES 3,000 <small>one-time</small></div><ul><li>CV tailored for up to 2 jobs</li><li>Cover letter for each job</li><li>LinkedIn profile rewrite</li><li>Word and PDF files</li><li>3 free revisions</li></ul></div></div>
+<h3 class="sub">Add-ons</h3>
+<div class="tbl"><table><thead><tr><th>Extra</th><th>Price (KES)</th></tr></thead><tbody><tr><td>Extra cover letter</td><td>500</td></tr><tr><td>Extra CV tailored to another job</td><td>700</td></tr><tr><td>LinkedIn profile rewrite</td><td>1,000</td></tr><tr><td>Update or re-format your existing CV</td><td>From 500</td></tr><tr><td>24-hour rush delivery</td><td>+500</td></tr></tbody></table></div>
+<p class="pnote">Prices are in Kenya Shillings. Not sure which package fits? Send me your current CV and the job you are aiming for, and I will recommend one.</p>
+<div class="nav"><a href="errand.html">&larr; Previous project</a><a href="kype.html">Next project &rarr;</a></div>
+<a class="btn" href="index.html#contact">Work with me</a>
+</main>
+</body>
+</html>

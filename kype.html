@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KYPE Ecommerce Platform | Nelson K</title>
+<link rel="icon" href="img/ceo.jpg">
+<style>
+:root{--first:hsl(150,55%,45%);--bg:hsl(150,12%,4%);--card:hsl(150,8%,10%);--line:hsl(150,8%,20%);--white:hsl(150,24%,98%);--text:hsl(150,4%,70%);
+--grad:linear-gradient(90deg,hsl(150,75%,60%),hsl(150,100%,85%) 40%,hsl(150,100%,85%) 60%,hsl(150,75%,60%))}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Poppins,"Segoe UI",system-ui,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto;padding:1.2rem 1rem}
+.top .logo{color:var(--white);font-weight:600}
+.top .back{color:var(--white);font-weight:600}
+.top .back:hover{color:var(--first)}
+main{max-width:1000px;margin:0 auto;padding:1rem 1rem 3rem}
+.num{color:var(--first);font-size:2rem;font-weight:600}
+h1{color:var(--white);font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:.3rem 0 1rem}
+.lead{font-size:1.1rem;max-width:60ch}
+.pic{display:block;position:relative;margin:2rem 0;padding:1rem;background:var(--card);border-radius:1.5rem}
+.pic img{display:block;width:100%;max-height:70vh;object-fit:cover;border-radius:1rem}
+.pic span{position:absolute;right:1.6rem;bottom:1.6rem;background:rgba(0,0,0,.75);color:var(--white);padding:.35rem .9rem;border-radius:2rem;font-size:.85rem}
+h2{color:var(--white);font-size:1.5rem;margin:2.5rem 0 .8rem}
+p{max-width:68ch;margin-bottom:1rem}
+ul.list{list-style:none;display:grid;gap:.7rem;max-width:68ch}
+ul.list li{padding-left:1.5rem;position:relative}
+ul.list li::before{content:"";position:absolute;left:0;top:.7em;width:.55rem;height:.55rem;border-radius:50%;background:var(--first)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);color:var(--white);border-radius:.75rem;padding:.35rem .9rem;font-size:.85rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.nav a{color:var(--white);font-weight:600}
+.nav a:hover{color:var(--first)}
+.btn{display:inline-block;background:var(--grad);color:#111;font-weight:600;padding:.9rem 2rem;border-radius:4rem;margin-top:1rem}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;margin-top:1rem}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.plan.pop{border-color:var(--first)}
+.plan .badge{position:absolute;top:-.7rem;right:1rem;background:var(--grad);color:#111;font-size:.72rem;font-weight:600;padding:.15rem .7rem;border-radius:2rem}
+.plan h3{color:var(--white);font-size:1.1rem}
+.plan .who{font-size:.82rem;line-height:1.4}
+.plan .price{color:var(--white);font-size:1.55rem;font-weight:600;line-height:1.2;margin:.3rem 0}
+.plan .price small{font-size:.8rem;color:var(--text);font-weight:400}
+.plan ul{list-style:none;display:grid;gap:.35rem;font-size:.85rem;flex:1}
+.plan ul li{padding-left:1.2rem;position:relative;line-height:1.45}
+.plan ul li::before{content:"";position:absolute;left:0;top:.55em;width:.45rem;height:.45rem;border-radius:50%;background:var(--first)}
+.plan .foot{border-top:1px solid var(--line);padding-top:.7rem;margin-top:.4rem;font-size:.78rem;line-height:1.5}
+.plan .foot b{color:var(--white);font-weight:600}
+.tbl{overflow-x:auto;margin-top:1rem;border:1px solid var(--line);border-radius:1rem;background:var(--card)}
+.tbl table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:520px}
+.tbl th,.tbl td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{color:var(--white);font-weight:600;font-size:.8rem}
+.tbl td:first-child{color:var(--white);font-weight:600}
+.pnote{font-size:.82rem;max-width:68ch;margin-top:1rem;margin-bottom:0}
+h3.sub{color:var(--white);font-size:1.05rem;margin:2rem 0 0}
+</style>
+</head>
+<body>
+<div class="top"><a class="logo" href="index.html">Nelson K</a><a class="back" href="index.html#work">&larr; All works</a></div>
+<main>
+<span class="num">01</span>
+<h1>KYPE Ecommerce Platform</h1>
+<p class="lead">A complete online shop for Kenyan merchants, with a searchable storefront, a shopping cart, an admin dashboard and payment by M-Pesa STK Push.</p>
+<a class="pic" href="img/kype.webp" target="_blank" title="Open full size"><img src="img/kype.webp" alt="KYPE Ecommerce Platform preview"><span>Click to view full size</span></a>
+<h2>About this project</h2>
+<p>KYPE gives a merchant one place to run an online store. The company administrator registers the business, builds a catalogue of categories, brands and products, and manages orders, payments and users from a single dashboard.</p>
+<p>Customers browse the storefront, filter by brand or category, search by keyword and add items to a cart whose total updates as they shop. To buy, they log in or create an account and pay with an M-Pesa prompt on their phone. The platform is fully operational and the M-Pesa STK Push payment has been tested from start to finish.</p>
+<h2>What it does</h2>
+<ul class="list">
+<li>Storefront with brand and category filters and keyword search</li>
+<li>Cart with quantity controls and a live total</li>
+<li>Account required at checkout, and the cart is kept after login</li>
+<li>Payment by M-Pesa STK Push, recorded against the order</li>
+<li>Admin dashboard for products, categories, brands, orders, payments and users</li>
+</ul>
+<h2>Built with</h2>
+<ul class="chips">
+<li>PHP</li>
+<li>PDO</li>
+<li>HTML5 and CSS3</li>
+<li>JavaScript</li>
+<li>Relational database</li>
+<li>Safaricom Daraja (M-Pesa)</li>
+</ul>
+<h2>Pricing</h2>
+<p>Pick a monthly plan, pay per sale, or own the platform outright. M-Pesa STK Push is included in every plan, and you can move up at any time without losing data.</p>
+<div class="plans"><div class="plan"><h3>Kiosk</h3><p class="who" style="margin:0">Home seller or small stall</p><div class="price">KES 5,500 <small>/ month</small></div><ul><li>Up to 100 products</li><li>Up to 200 orders a month</li><li>2 administrator accounts</li><li>Email support, business hours</li></ul><div class="foot"><b>Setup</b> KES 25,000<br><b>Annual prepay</b> KES 55,000 (2 months free)<br><b>First year</b> KES 80,000</div></div><div class="plan pop"><span class="badge">Most popular</span><h3>Duka</h3><p class="who" style="margin:0">Established shop or boutique</p><div class="price">KES 12,500 <small>/ month</small></div><ul><li>Up to 1,000 products</li><li>Up to 1,500 orders a month</li><li>5 administrator accounts</li><li>Email and phone support</li></ul><div class="foot"><b>Setup</b> KES 50,000<br><b>Annual prepay</b> KES 125,000 (2 months free)<br><b>First year</b> KES 175,000</div></div><div class="plan"><h3>Supermarket</h3><p class="who" style="margin:0">Busy multi-category retailer</p><div class="price">KES 28,000 <small>/ month</small></div><ul><li>Up to 10,000 products</li><li>Up to 8,000 orders a month</li><li>15 admins, up to 3 branches</li><li>Priority support, 4-hour response</li></ul><div class="foot"><b>Setup</b> KES 100,000<br><b>Annual prepay</b> KES 280,000 (2 months free)<br><b>First year</b> KES 380,000</div></div><div class="plan"><h3>Mall</h3><p class="who" style="margin:0">Chain, large brand or group</p><div class="price">From KES 60,000 <small>/ month</small></div><ul><li>Unlimited products and stores</li><li>Custom order volumes</li><li>Unlimited administrators</li><li>Dedicated manager and SLA</li></ul><div class="foot"><b>Setup</b> KES 200,000<br><b>Annual prepay</b> from KES 600,000<br><b>First year</b> from KES 800,000</div></div></div>
+<h3 class="sub">Other ways to buy</h3>
+<div class="tbl"><table><thead><tr><th>Option</th><th>Price (KES)</th><th>What you get</th></tr></thead><tbody><tr><td>Pay-as-you-sell</td><td>1.5% of each paid order, minimum 3,500 a month. Setup 15,000</td><td>Full storefront and M-Pesa STK Push, no monthly commitment beyond the minimum</td></tr><tr><td>Self-hosted licence</td><td>250,000 one-time (range 180,000 to 350,000) + 50,000 a year</td><td>Installed on your server, Daraja set-up help, one branding round, 3 months of support</td></tr><tr><td>White-label licence</td><td>450,000 one-time for up to 10 client stores + 90,000 a year</td><td>Agency branding, deployment kit and partner support. Extra store 35,000</td></tr><tr><td>Institutional edition</td><td>2,400,000 one-time (range 1,800,000 to 3,500,000) + 480,000 a year</td><td>Custom multi-seller storefront for counties, SACCOs, universities and NGOs, staff training, security audit, SLA</td></tr></tbody></table></div>
+<p class="pnote">Shoppers use the storefront free of charge. Try a free 14-day demo store before you pay. NGOs, faith-based groups and student start-ups get 15% off setup and subscription on Kiosk and Duka. Extras such as SMS bundles, discount codes, stock control or a mobile app are priced separately. All prices are in Kenya Shillings and exclude 16% VAT.</p>
+<div class="nav"><a href="cv.html">&larr; Previous project</a><a href="tms.html">Next project &rarr;</a></div>
+<a class="btn" href="index.html#contact">Work with me</a>
+</main>
+</body>
+</html>

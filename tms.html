@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Management System | Nelson K</title>
+<link rel="icon" href="img/ceo.jpg">
+<style>
+:root{--first:hsl(150,55%,45%);--bg:hsl(150,12%,4%);--card:hsl(150,8%,10%);--line:hsl(150,8%,20%);--white:hsl(150,24%,98%);--text:hsl(150,4%,70%);
+--grad:linear-gradient(90deg,hsl(150,75%,60%),hsl(150,100%,85%) 40%,hsl(150,100%,85%) 60%,hsl(150,75%,60%))}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Poppins,"Segoe UI",system-ui,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto;padding:1.2rem 1rem}
+.top .logo{color:var(--white);font-weight:600}
+.top .back{color:var(--white);font-weight:600}
+.top .back:hover{color:var(--first)}
+main{max-width:1000px;margin:0 auto;padding:1rem 1rem 3rem}
+.num{color:var(--first);font-size:2rem;font-weight:600}
+h1{color:var(--white);font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:.3rem 0 1rem}
+.lead{font-size:1.1rem;max-width:60ch}
+.pic{display:block;position:relative;margin:2rem 0;padding:1rem;background:var(--card);border-radius:1.5rem}
+.pic img{display:block;width:100%;max-height:70vh;object-fit:cover;border-radius:1rem}
+.pic span{position:absolute;right:1.6rem;bottom:1.6rem;background:rgba(0,0,0,.75);color:var(--white);padding:.35rem .9rem;border-radius:2rem;font-size:.85rem}
+h2{color:var(--white);font-size:1.5rem;margin:2.5rem 0 .8rem}
+p{max-width:68ch;margin-bottom:1rem}
+ul.list{list-style:none;display:grid;gap:.7rem;max-width:68ch}
+ul.list li{padding-left:1.5rem;position:relative}
+ul.list li::before{content:"";position:absolute;left:0;top:.7em;width:.55rem;height:.55rem;border-radius:50%;background:var(--first)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);color:var(--white);border-radius:.75rem;padding:.35rem .9rem;font-size:.85rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.nav a{color:var(--white);font-weight:600}
+.nav a:hover{color:var(--first)}
+.btn{display:inline-block;background:var(--grad);color:#111;font-weight:600;padding:.9rem 2rem;border-radius:4rem;margin-top:1rem}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;margin-top:1rem}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.plan.pop{border-color:var(--first)}
+.plan .badge{position:absolute;top:-.7rem;right:1rem;background:var(--grad);color:#111;font-size:.72rem;font-weight:600;padding:.15rem .7rem;border-radius:2rem}
+.plan h3{color:var(--white);font-size:1.1rem}
+.plan .who{font-size:.82rem;line-height:1.4}
+.plan .price{color:var(--white);font-size:1.55rem;font-weight:600;line-height:1.2;margin:.3rem 0}
+.plan .price small{font-size:.8rem;color:var(--text);font-weight:400}
+.plan ul{list-style:none;display:grid;gap:.35rem;font-size:.85rem;flex:1}
+.plan ul li{padding-left:1.2rem;position:relative;line-height:1.45}
+.plan ul li::before{content:"";position:absolute;left:0;top:.55em;width:.45rem;height:.45rem;border-radius:50%;background:var(--first)}
+.plan .foot{border-top:1px solid var(--line);padding-top:.7rem;margin-top:.4rem;font-size:.78rem;line-height:1.5}
+.plan .foot b{color:var(--white);font-weight:600}
+.tbl{overflow-x:auto;margin-top:1rem;border:1px solid var(--line);border-radius:1rem;background:var(--card)}
+.tbl table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:520px}
+.tbl th,.tbl td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{color:var(--white);font-weight:600;font-size:.8rem}
+.tbl td:first-child{color:var(--white);font-weight:600}
+.pnote{font-size:.82rem;max-width:68ch;margin-top:1rem;margin-bottom:0}
+h3.sub{color:var(--white);font-size:1.05rem;margin:2rem 0 0}
+</style>
+</head>
+<body>
+<div class="top"><a class="logo" href="index.html">Nelson K</a><a class="back" href="index.html#work">&larr; All works</a></div>
+<main>
+<span class="num">02</span>
+<h1>Task Management System</h1>
+<p class="lead">A role-based system where administrators assign tasks, employees report progress with PDF proof of work, and everyone is notified of key events.</p>
+<a class="pic" href="img/tms.png" target="_blank" title="Open full size"><img src="img/tms.png" alt="Task Management System preview"><span>Click to view full size</span></a>
+<h2>About this project</h2>
+<p>TMS gives an organisation one structured place to manage work. An administrator manages staff, creates tasks with due dates and assigns them. Employees see only their own tasks, update progress and submit a PDF as evidence.</p>
+<p>Every assignment and submission is stored permanently, and the administrator is notified, with a Download PDF button, when work is updated.</p>
+<h2>What it does</h2>
+<ul class="list">
+<li>Administrator and employee roles, each with its own dashboard</li>
+<li>Employee management and task assignment with due dates</li>
+<li>Filters for Due Today and Overdue tasks</li>
+<li>Six dashboard counters for employees</li>
+<li>Mandatory PDF upload when a task is In Progress or Completed</li>
+<li>Notifications with an unread count and PDF download for admins</li>
+</ul>
+<h2>Built with</h2>
+<ul class="chips">
+<li>PHP</li>
+<li>Python</li>
+<li>PostgreSQL</li>
+<li>Bootstrap</li>
+<li>JavaScript</li>
+<li>Font Awesome</li>
+</ul>
+<h2>Pricing</h2>
+<p>A one-time licence with yearly support, priced by the size of your team. Prefer not to host it yourself? There is a per-user monthly plan too.</p>
+<div class="plans"><div class="plan"><h3>Small Team</h3><p class="who" style="margin:0">Individual or small team, up to 10 users</p><div class="price">KES 25,000 to 50,000 <small>one-time</small></div><ul><li>Licence, installation and training</li><li>Full documentation included</li><li>Admin and employee dashboards</li><li>PDF proof-of-work uploads</li></ul><div class="foot"><b>Annual support</b> KES 5,000 to 10,000</div></div><div class="plan pop"><span class="badge">Most popular</span><h3>Business or School</h3><p class="who" style="margin:0">Up to 50 users</p><div class="price">KES 120,000 to 250,000 <small>one-time</small></div><ul><li>Licence, installation and training</li><li>Full documentation included</li><li>Notifications and PDF review</li><li>Task filters: Due Today and Overdue</li></ul><div class="foot"><b>Annual support</b> KES 20,000 to 40,000</div></div><div class="plan"><h3>Company, NGO or SACCO</h3><p class="who" style="margin:0">50 to 300 users</p><div class="price">KES 300,000 to 650,000 <small>one-time</small></div><ul><li>Licence, installation and training</li><li>Full documentation included</li><li>Suited to several departments</li><li>Priority help from the developer</li></ul><div class="foot"><b>Annual support</b> KES 50,000 to 100,000</div></div><div class="plan"><h3>County or National Office</h3><p class="who" style="margin:0">300+ users, tender process</p><div class="price">KES 900,000 to 2,500,000 <small>one-time</small></div><ul><li>On-site training</li><li>Formal acceptance testing</li><li>Source-code escrow or custom reporting</li><li>Built for tender and procurement</li></ul><div class="foot"><b>Annual support</b> KES 150,000 to 350,000</div></div></div>
+<h3 class="sub">Other ways to pay</h3>
+<div class="tbl"><table><thead><tr><th>Option</th><th>Price (KES)</th><th>Best for</th></tr></thead><tbody><tr><td>Software-as-a-Service</td><td>300 to 600 per user per month, support included</td><td>Small businesses that want it hosted and maintained for them</td></tr><tr><td>Perpetual licence + support</td><td>One payment, then 15% to 20% a year</td><td>Government and larger organisations</td></tr><tr><td>Customisation</td><td>2,000 to 3,500 per hour</td><td>Email or SMS alerts, reports, branding or other extra features</td></tr></tbody></table></div>
+<p class="pnote">Every price bundles the licence, installation, training and documentation. All prices are in Kenya Shillings and exclude 16% VAT.</p>
+<div class="nav"><a href="kype.html">&larr; Previous project</a><a href="hbms.html">Next project &rarr;</a></div>
+<a class="btn" href="index.html#contact">Work with me</a>
+</main>
+</body>
+</html>
